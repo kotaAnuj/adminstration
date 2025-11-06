@@ -13,13 +13,13 @@
 	// are not committed. Note: Firebase config is public, but we still keep it out of VCS.
 	const E = (window.ENV || {});
 	const firebaseConfig = {
-		apiKey: E.FIREBASE_API_KEY,
-		authDomain: E.FIREBASE_AUTH_DOMAIN,
-		projectId: E.FIREBASE_PROJECT_ID,
-		storageBucket: E.FIREBASE_STORAGE_BUCKET,
-		messagingSenderId: E.FIREBASE_MESSAGING_SENDER_ID,
-		appId: E.FIREBASE_APP_ID,
-		measurementId: E.FIREBASE_MEASUREMENT_ID
+		apiKey: "AIzaSyDzG7ALtTD4NKHwFDj-sWJCdWvSOL-UphU",
+  authDomain: "chargekart-6b4b6.firebaseapp.com",
+  projectId: "chargekart-6b4b6",
+  storageBucket: "chargekart-6b4b6.firebasestorage.app",
+  messagingSenderId: "142662338683",
+  appId: "1:142662338683:web:05887bc5252eb756fffade",
+  measurementId: "G-Q5XGRGDS5J"
 	};
 
 	// Basic validation to help during setup
